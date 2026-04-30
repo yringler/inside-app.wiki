@@ -6,7 +6,7 @@
 
 ## Contact
 
-For questions, feedback, or issues, email: **[yrappdev@gmail.com]**
+For questions, feedback, or issues, email: **yrappdev@gmail.com**
 
 ---
 
@@ -34,4 +34,4 @@ Content feedback is especially welcome. Please email with the specific lesson an
 
 ## Additional Resources
 
-The text and supplementary materials are available at [[www.shaarhayichudresources.com](https://www.shaarhayichudresources.com/)](https://shaarhayichudresources.com).
+The text and supplementary materials are available at [www.shaarhayichudresources.com](https://www.shaarhayichudresources.com/).
